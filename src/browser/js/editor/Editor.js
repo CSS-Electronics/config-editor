@@ -20,8 +20,8 @@ const version = "v" + packageJson.version
 
 // define UIschema and Rule Schema names for auto-loading purposes
 export const uiSchemaAry = {"CANedge": [
-  "uischema-01.09.json | Simple",
-  "uischema-01.09.json | Advanced"
+  "uischema-01.10.json | Simple",
+  "uischema-01.10.json | Advanced"
 ], "CANmod": [
   "uischema-01.03.json | CANmod.gps",
   "uischema-01.04.json | CANmod.gps",
@@ -49,7 +49,12 @@ export const schemaAry = {"CANedge": [
   "schema-01.09.json | CANedge1",
   "schema-01.09.json | CANedge3 GNSS",
   "schema-01.09.json | CANedge2 GNSS",
-  "schema-01.09.json | CANedge1 GNSS"
+  "schema-01.09.json | CANedge1 GNSS",
+  "schema-01.10.json | CANedge2",
+  "schema-01.10.json | CANedge1",
+  "schema-01.10.json | CANedge3 GNSS",
+  "schema-01.10.json | CANedge2 GNSS",
+  "schema-01.10.json | CANedge1 GNSS"
 ], "CANmod": [
   "schema-01.03.json | CANmod.gps",
   "schema-01.04.json | CANmod.gps",
