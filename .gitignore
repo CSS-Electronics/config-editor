@@ -10,3 +10,6 @@ gps-editor/*
 # built single-file editors (produce with npm run canedge / canmod)
 canedge-editor/index.html
 canmod-editor/index.html
+# local working notes
+CLAUDE.md
+.claude*
